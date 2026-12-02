@@ -40,4 +40,8 @@ Keep `Salary_Data.csv` in the same directory as the notebook so its existing rel
 
 ## Screenshot scope
 
-This repository is primarily notebook-based analytics rather than a web application. Its evidence is the executed notebook output and analysis, not a web UI screenshot. No fabricated browser screenshot is included.
+This repository is primarily notebook-based analytics rather than a web application. The image below is a browser capture of the saved output from `Mini Project 04/Salary.ipynb`; it is notebook evidence, not a web-app screenshot.
+
+![Salary regression notebook output](docs/screenshots/01-salary-regression-notebook.png)
+
+[Open the exported notebook HTML](docs/screenshots/salary-regression.html).
